@@ -1,0 +1,15 @@
+{
+  "name": "saltpage",
+  "displayName": "saltpage",
+  "version": "1.0.0",
+  "description": "말로 적는 간편장부와 가계부. 매출과 비용, 생활비를 대화로 기록하고 고치고, 이번 달을 정리해요.",
+  "author": {
+    "name": "saltpage",
+    "email": "help@saltpage.com",
+    "url": "https://saltpage.com"
+  },
+  "homepage": "https://saltpage.com",
+  "privacyPolicyUrl": "https://saltpage.com/privacy",
+  "repository": "https://github.com/nebula0225/saltpage-plugin",
+  "keywords": ["간편장부", "가계부", "장부", "매출", "지출", "개인사업자", "bookkeeping", "household", "korea"]
+}

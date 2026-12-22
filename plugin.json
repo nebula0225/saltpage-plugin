@@ -1,0 +1,45 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "saltpage",
+  "version": "1.0.0",
+  "description": "Record and review a Korean business ledger and a household book by chatting.",
+  "author": {
+    "name": "saltpage",
+    "email": "help@saltpage.com",
+    "url": "https://saltpage.com"
+  },
+  "homepage": "https://saltpage.com",
+  "repository": "https://github.com/nebula0225/saltpage-plugin",
+  "keywords": ["간편장부", "가계부", "장부", "매출", "지출", "개인사업자", "bookkeeping", "household", "korea"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "saltpage",
+        "shortDescription": "Korean ledger & household book",
+        "longDescription": "saltpage keeps two books for people in Korea: a simple business ledger (간편장부) for sole proprietors and a household book (가계부) for private money. Say what you sold, bought or spent, and it is written into the right book. Ask for a month or a year and get the sums by account or category. Entries can be corrected or deleted in the same chat.\n\nAmounts are in Korean won. A free saltpage account is needed. saltpage does not file taxes and does not fetch bank or card records by itself.",
+        "developerName": "saltpage",
+        "category": "Productivity",
+        "capabilities": ["Read entries and sums", "Record, edit and delete entries"],
+        "websiteURL": "https://saltpage.com",
+        "privacyPolicyURL": "https://saltpage.com/privacy",
+        "termsOfServiceURL": "https://saltpage.com/terms",
+        "defaultPrompt": [
+          "오늘 카드로 5만원 팔았고 재료비 2만원 썼어. 장부에 적어줘.",
+          "점심 9천원 가계부에 적어줘.",
+          "이번 달 매출과 비용을 정리해줘."
+        ],
+        "brandColor": "#153E34",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "publication": {
+        "translations": {
+          "ko-KR": {
+            "subtitle": "말로 적는 간편장부와 가계부",
+            "description": "saltpage는 개인사업자의 간편장부와 개인의 가계부를 쓰는 서비스예요. 판 것과 산 것, 쓴 돈을 말하면 알맞은 곳에 적어요. 한 달이나 한 해를 물어보면 항목별로 얼마인지 정리하고, 잘못 적은 내역도 같은 대화에서 고치거나 지워요.\n\n무료 saltpage 계정이 필요해요. 세금 신고를 대신하거나 은행과 카드 내역을 스스로 불러오지는 않아요."
+          }
+        }
+      }
+    }
+  }
+}
