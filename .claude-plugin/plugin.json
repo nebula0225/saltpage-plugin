@@ -2,7 +2,7 @@
   "name": "saltpage",
   "displayName": "saltpage",
   "version": "1.0.0",
-  "description": "말로 적는 간편장부와 가계부. 매출과 비용, 생활비를 대화로 기록하고 고치고, 이번 달을 정리해요.",
+  "description": "Record and review a Korean business ledger and a household book by chatting.",
   "author": {
     "name": "saltpage",
     "email": "help@saltpage.com",

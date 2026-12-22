@@ -24,9 +24,9 @@
         "privacyPolicyURL": "https://saltpage.com/privacy",
         "termsOfServiceURL": "https://saltpage.com/terms",
         "defaultPrompt": [
-          "오늘 카드로 5만원 팔았고 재료비 2만원 썼어. 장부에 적어줘.",
-          "점심 9천원 가계부에 적어줘.",
-          "이번 달 매출과 비용을 정리해줘."
+          "I sold 50,000 won by card today and spent 20,000 won on materials. Add it to my ledger.",
+          "Put 9,000 won for lunch in my household book.",
+          "Sum up this month's sales and costs."
         ],
         "brandColor": "#153E34",
         "composerIcon": "./assets/icon.png",
