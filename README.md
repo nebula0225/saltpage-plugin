@@ -21,6 +21,15 @@ You can name several entries at once. Korean works just as well.
 The ledger needs a business registered at saltpage. The household book works right away. You can disconnect at any time
 on your saltpage account page.
 
+## If something does not work
+
+- **The app says saltpage is not connected:** open the connector's settings in your AI app, connect it again and press
+  **연결하기** (Connect).
+- **The ledger cannot be used:** register your business at [saltpage](https://app.saltpage.com) first.
+- **An entry landed in the wrong book or has a wrong amount:** say so in the chat and it is moved or corrected. You can
+  also edit it at saltpage.
+- **Anything else:** write to help@saltpage.com.
+
 ## Data
 
 - The plugin connects to one address only, `https://app.saltpage.com/mcp`, and you sign in with OAuth. It runs nothing on
