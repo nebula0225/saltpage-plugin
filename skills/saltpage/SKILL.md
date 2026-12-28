@@ -1,12 +1,12 @@
 ---
 name: saltpage
-description: Record, look up, sum up, correct or delete money entries in the user's saltpage books, the business ledger (간편장부) and the household book (가계부). Use when the user says what they sold, bought, spent or earned and wants it written down, shares a receipt or a card or bank statement to record, or asks about sales, costs or spending for a month or a year. Typical requests are "오늘 재료비 3만원 적어줘", "점심 9천원 가계부에", "이번 달 지출 정리해줘", "방금 적은 거 고쳐줘".
+description: Record, look up, sum up, correct or delete money entries in the user's saltpage books, the business ledger (간편장부) and the household book (가계부), and keep the members of their shop (회원관리), with passes, payments and attendance. Use when the user says what they sold, bought, spent or earned and wants it written down, shares a receipt or a card or bank statement to record, asks about sales, costs or spending for a month or a year, or says who came, paid, renews or takes a break at their shop. Typical requests are "오늘 재료비 3만원 적어줘", "점심 9천원 가계부에", "이번 달 지출 정리해줘", "방금 적은 거 고쳐줘", "이번 주에 끝나는 회원 알려줘", "민수 오늘 출석 처리해줘".
 ---
 
 # saltpage
 
 Two separate books belong to one person. The ledger (간편장부) holds business sales and costs. The household book (가계부)
-holds private money.
+holds private money. Beside them, the member book (회원관리) keeps the members of the user's shop.
 
 ## Before anything else
 
@@ -54,7 +54,16 @@ the number of entries and the total, and name the rows that were left out or cou
 3. When several entries fit the description, show them and ask which one is meant.
 4. A deletion is final. Afterwards say what was deleted, so that it can be written again if it was a mistake.
 
-Entries that came from a member's payment keep their account and amount. Those change only in saltpage itself.
+An entry that came from a member's payment keeps its account and amount. Its amount is corrected on the payment, with
+`update_member_payment`.
+
+## Members
+
+- Send the name as the user said it. When an answer asks to choose a member or a pass, nothing was written: ask the user.
+- When a pass is to go on (연장) and nothing was said of money, ask whether it was paid, is owed or is free.
+- A payment goes to the ledger only when the user asks, with `add_member_payment_to_ledger`, never as a new entry.
+- For who owes money or whose pass runs out use `get_members_summary`.
+- Tell the user what a `note` in an answer says.
 
 ## Answering
 

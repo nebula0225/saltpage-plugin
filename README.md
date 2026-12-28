@@ -10,6 +10,8 @@ business ledger (간편장부) for sole proprietors and a household book (가계
 - "Put 9,000 won for lunch in my household book."
 - "Sum up this month's sales and costs."
 - "Change the materials I just added to 25,000 won."
+- "Whose pass runs out this week?"
+- "Mark Kim Minsu as attended today."
 
 You can name several entries at once. Korean works just as well.
 
@@ -18,14 +20,14 @@ You can name several entries at once. Korean works just as well.
 1. Add the plugin and connect saltpage.
 2. Sign in to saltpage and press **연결하기** (Connect). If you have no account, you can sign up for free on the way.
 
-The ledger needs a business registered at saltpage. The household book works right away. You can disconnect at any time
-on your saltpage account page.
+The ledger and the members of a shop (회원관리) need a business registered at saltpage. The household book works right
+away. You can disconnect at any time on your saltpage account page.
 
 ## If something does not work
 
 - **The app says saltpage is not connected:** open the connector's settings in your AI app, connect it again and press
   **연결하기** (Connect).
-- **The ledger cannot be used:** register your business at [saltpage](https://app.saltpage.com) first.
+- **The ledger or the members cannot be used:** register your business at [saltpage](https://app.saltpage.com) first.
 - **An entry landed in the wrong book or has a wrong amount:** say so in the chat and it is moved or corrected. You can
   also edit it at saltpage.
 - **Anything else:** write to help@saltpage.com.
@@ -36,8 +38,11 @@ on your saltpage account page.
   your computer.
 - Entries you ask for are stored in your saltpage account. The AI app can read, add, change and delete entries in both
   books. It can also see your name and nickname, and your business's name and VAT type.
-- Your email, business registration number and the member list of saltpage's member service are not sent to the AI app.
-  Names written in an entry, such as a customer's, are shown with that entry.
-- saltpage does not file taxes and does not fetch bank or card records by itself.
+- The AI app can also read and change the members of your business: their passes, pauses, payments and attendance. It
+  cannot delete a member. A member's phone number is sent with its middle hidden. The full number, the address, the
+  birthday, the email and the notes are sent only when they are asked for.
+- Your own email and your business registration number are not sent to the AI app. Names written in an entry, such as a
+  customer's, are shown with that entry.
+- saltpage does not move money, does not file taxes and does not fetch bank or card records by itself.
 
 [Privacy policy](https://saltpage.com/privacy) · [Terms](https://saltpage.com/terms) · help@saltpage.com
