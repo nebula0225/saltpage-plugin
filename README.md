@@ -8,6 +8,7 @@ business ledger (간편장부) for sole proprietors and a household book (가계
 
 - "I sold 50,000 won by card today and spent 20,000 won on materials. Add it to my ledger."
 - "Put 9,000 won for lunch in my household book."
+- "I put 300,000 won into my savings account today."
 - "Sum up this month's sales and costs."
 - "Change the materials I just added to 25,000 won."
 - "Whose pass runs out this week?"

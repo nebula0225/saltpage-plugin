@@ -30,15 +30,17 @@ Details that matter:
 - `amount` is all the money that changed hands, VAT included. Send `vat` only when a receipt states it. saltpage works
   out the rest.
 - Choose the closest account or category from the listed ones and name it in the answer, so that the user can correct it.
+- In the household book money put into savings or investments (적금, 예금, 투자, 저금통) is `saving`, not spending. Money taken
+  back out of savings is not income; only its interest is. What is left is income - expense - saving.
 - Leave out payment method, receipt type and counterparty when they were not mentioned. Do not guess them.
 - When the answer says that the entries were recorded already, tell the user. Send `record_again` only when they
   really mean a second, identical entry.
 
 ## Receipts and statements
 
-Read every row, then record up to 100 entries per call. Leave out transfers between the user's own accounts and
-payments of a card bill whose purchases are recorded one by one, as they would count money twice. At the end give
-the number of entries and the total, and name the rows that were left out or could not be read.
+Read every row, then record up to 100 entries per call. Leave out transfers between the user's own accounts,
+other than those into savings, and payments of a card bill whose purchases are recorded one by one, as they would count
+money twice. At the end give the number of entries and the total, and name the rows that were left out or could not be read.
 
 ## Looking up and summing up
 
