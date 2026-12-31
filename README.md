@@ -13,6 +13,7 @@ business ledger (간편장부) for sole proprietors and a household book (가계
 - "Change the materials I just added to 25,000 won."
 - "Whose pass runs out this week?"
 - "Mark Kim Minsu as attended today."
+- "Attach the receipt photos in this folder to their entries." (Claude Code, Codex and other apps that can send files)
 
 You can name several entries at once. Korean works just as well.
 
@@ -31,17 +32,22 @@ away. You can disconnect at any time on your saltpage account page.
 - **The ledger or the members cannot be used:** register your business at [saltpage](https://app.saltpage.com) first.
 - **An entry landed in the wrong book or has a wrong amount:** say so in the chat and it is moved or corrected. You can
   also edit it at saltpage.
+- **A file cannot be attached:** connect your Google Drive first. Open any entry at saltpage and press **파일 추가** (Add
+  file). An app that cannot send files itself cannot attach them; add the file at saltpage instead.
 - **Anything else:** write to help@saltpage.com.
 
 ## Data
 
-- The plugin connects to one address only, `https://app.saltpage.com/mcp`, and you sign in with OAuth. It runs nothing on
-  your computer.
+- The plugin connects to one host only, `app.saltpage.com`: to `https://app.saltpage.com/mcp`, where you sign in with OAuth,
+  and to links there, good for an hour, for files you ask to attach. The plugin runs nothing on your computer.
 - Entries you ask for are stored in your saltpage account. The AI app can read, add, change and delete entries in both
   books. It can also see your name and nickname, and your business's name and VAT type.
 - The AI app can also read and change the members of your business: their passes, pauses, payments and attendance. It
   cannot delete a member. A member's phone number is sent with its middle hidden. The full number, the address, the
   birthday, the email and the notes are sent only when they are asked for.
+- An AI app that can send files itself can attach them to an entry of either book. They are kept in your own Google Drive,
+  which you connect at saltpage. The AI app learns how many files an entry has, but cannot open them or
+  take one off. When it deletes an entry, the files of that entry go to the trash of your Google Drive.
 - Your own email and your business registration number are not sent to the AI app. Names written in an entry, such as a
   customer's, are shown with that entry.
 - saltpage does not move money, does not file taxes and does not fetch bank or card records by itself.
